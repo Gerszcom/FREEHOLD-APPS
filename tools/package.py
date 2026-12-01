@@ -48,6 +48,9 @@ FILES = {
     # its scripts/freehold-dist.sh, run with this path, puts the program
     # directory here in the FREEHOLD checkout it was built against.
     "PROSPECTOR": [("dist/extras/APPS/PROSPECTOR", "")],
+    # STREAM, the signage player: FREEHOLD's ports/stream/dist.sh stages
+    # its directory here (FREEHOLD D-307, D-308).
+    "STREAM": [("dist/extras/APPS/STREAM", "")],
 }
 
 STAMP = (2026, 1, 1, 0, 0, 0)

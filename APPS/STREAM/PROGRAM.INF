@@ -1,0 +1,9 @@
+[Program]
+Name=STREAM
+Version=0.1.0-1
+Description=A signage player: one live HLS stream (with its sound) or one picture, full-screen, forever; STREAM.CFG, a web panel and Tailscale to change it
+Licence=LGPL-2.1-or-later (STREAM and FFmpeg, COPYING.LGPL); MIT (FREEHOLD's code and C library); the Rust crates in LICENSES.TXT (MIT, BSD, ISC, 0BSD)
+Source=SOURCE.TXT: FFmpeg 9.1 (74e4393595cf2b5857f0da925c4e0dd74ea306e5) with FREEHOLD's patch and the player, https://github.com/Gerszcom/FREEHOLD ports/ffmpeg and ports/stream, built by their build.sh and dist.sh
+
+[Commands]
+STREAM=STREAM.EXE

@@ -30,6 +30,9 @@ CHECKS = {
     "FILESERVE": [("DIR C:\\APPS\\FILESERVE", r"FILE-SERVE\.EXE")],
     "NONET": [("DIR C:\\APPS\\NONET", r"NONET\.EXE")],
     "PROSPECTOR": [("C:\\APPS\\PROSPECTOR\\PROSPECTOR --version", r"Prospector \d+\.\d+\.\d+")],
+    # NETSURF is full-screen (FREEHOLD's stage 41 starts the installed one).
+    "NETSURF": [("DIR C:\\APPS\\NETSURF\\FONTS", r"(?i)SANS\.TTF"),
+                ("TYPE C:\\APPS\\NETSURF\\SOURCE.TXT", r"NetSurf \S+ for FREEHOLD")],
 }
 
 

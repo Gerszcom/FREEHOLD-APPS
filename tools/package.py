@@ -51,6 +51,9 @@ FILES = {
     # STREAM, the signage player: FREEHOLD's ports/stream/dist.sh stages
     # its directory here (FREEHOLD D-307, D-308).
     "STREAM": [("dist/extras/APPS/STREAM", "")],
+    # NetSurf, the web browser: FREEHOLD's ports/netsurf/dist.sh stages its
+    # directory here (FREEHOLD D-316).
+    "NETSURF": [("dist/extras/APPS/NETSURF", "")],
 }
 
 STAMP = (2026, 1, 1, 0, 0, 0)

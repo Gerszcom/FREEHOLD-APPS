@@ -1,0 +1,9 @@
+[Program]
+Name=NETSURF
+Version=3.11-1
+Description=NetSurf, a small web browser that works on real websites: HTML, CSS, images, HTTPS and JavaScript with a time limit, full-screen with the mouse and keyboard
+Licence=GPL-2.0-only (NetSurf, COPYING); its libraries MIT, zlib, libpng, IJG/BSD (libjpeg-turbo), FTL (FreeType), Duktape MIT, the Rust crates and FREEHOLD's code in LICENSES.TXT; Expat MIT; fonts in FONTS: IBM Plex SIL OFL 1.1 (FONTS\OFL.TXT), DejaVu Bitstream Vera licence (FONTS\DEJAVU.TXT)
+Source=SOURCE.TXT (the complete source and the GPL's written offer): NetSurf 3.11 (3709818641a695f1dd0bf7435f04f91f5798db75) and its libraries at pinned commits with FREEHOLD's patches, https://github.com/Gerszcom/FREEHOLD ports/netsurf, built by its build.sh and dist.sh
+
+[Commands]
+NETSURF=NETSURF.EXE

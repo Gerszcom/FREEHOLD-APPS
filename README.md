@@ -31,6 +31,7 @@ application completely.
 | `FILESERVE` | `file-serve` 0.3.11: the current directory over HTTP | MIT or Apache-2.0 |
 | `NONET` | A Sudoku solver that animates its search | MIT |
 | `PROSPECTOR` | Prospector, a web browser written in Rust (full-screen, mouse and keyboard; `PROSPECTOR lists update` fetches its filter lists), built in its own repository, `elBandoler/Prospector` | AGPL-3.0-only; Stylo and adblock-rust MPL-2.0; its fonts (Roboto) Apache-2.0 |
+| `NETSURF` | NetSurf 3.11, a small web browser: HTML, CSS, PNG/JPEG/GIF, HTTPS checked against `C:\FREEHOLD\CERTS`, cookies, forms, JavaScript (Duktape) under a time limit so no page freezes it; full-screen with the mouse and keyboard, Esc quits. Built from FREEHOLD's `ports/netsurf` | GPL-2.0-only (source and written offer in `SOURCE.TXT`); its libraries MIT, Zlib, libpng, IJG/BSD, FTL; Expat MIT; Plex fonts OFL-1.1, DejaVu fonts Bitstream Vera |
 
 Each application's `PROGRAM.INF` (in `APPS/NAME/`) names it, its version,
 its licence and the exact source it was built from, and its commands. The
